@@ -1,12 +1,10 @@
-# Excel-Data-Analysis-Assignments
-Data Cleaning and Transformation using Microsoft Excel.
  # Excel Data Analysis – Assignment 2
 ## Data Cleaning and Transformation
 
 ### Project Overview
 This project focuses on data cleaning and transformation using Microsoft Excel. The main objective of this assignment was to identify and correct missing values, inconsistencies, formatting issues, and errors in the dataset to improve data quality and prepare it for further analysis.
 
-### 🛠️ Activities Performed
+###  Activities Performed
 
 #### 1. Data Organization
 - Converted the raw dataset into an Excel Table for better organization and data management.

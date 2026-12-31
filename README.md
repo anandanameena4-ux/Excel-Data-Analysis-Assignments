@@ -34,7 +34,7 @@ This project focuses on data cleaning and transformation using Microsoft Excel. 
 - Applied **Data Bars** to the Price column to visually compare price values.
 - Used conditional formatting to highlight cells containing "Electronics" in the Category column.
 
-### 📊 Excel Functions and Features Used
+### Excel Functions and Features Used
 
 | Functions / Features | Purpose |
 |---|---|
